@@ -1,0 +1,348 @@
+*{
+    
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;;
+}
+.div-one{
+    max-height:max-content;
+    /* position: relative; */
+}
+.ilustrous{
+    position:absolute;
+    top:0px;
+}
+.cloud{
+    position:relative;
+}
+.bird1{
+    position: absolute;
+    top: 0px;
+    left: 600px;
+}
+.bird2{
+    position: absolute;
+    top: 10px;
+    right: 130px;
+    filter: opacity(3);
+}
+.aeroplane{
+    position: absolute;
+    top: 5px;
+    right:0px;
+}
+.aeroplane{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: aeroplane;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes aeroplane {
+    from{
+        transform: translate(200px);
+    }
+    to{
+        transform: translate(-1900px);
+    }
+    
+}
+.helicopter{
+    position: absolute;
+    right:0;
+    top: 40px;
+}
+
+.helicopter{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name:helicopter;
+    animation-duration: 7s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes helicopter {
+    from{
+        transform: translate(400px);
+    }
+    to{
+        transform: translate(-1900px);
+    }
+    
+}
+.man{
+    position: absolute;
+    width: 150px;
+    right: 0px;
+    top:193px;
+}
+
+.man{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name:man;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes man {
+    from{
+        transform: translate(200px);
+    }
+    to{
+        transform: translate(-1900px);
+    }
+    
+}
+.woman{
+    position: absolute;
+    width: 150px;
+    left: 0px;
+    top:193px;
+}
+.woman{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name:woman;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    /* animation-delay: 3s; */
+    animation-iteration-count: infinite;
+}
+@keyframes woman {
+    from{
+        transform: translate(0px, 0px);
+    }
+    to{
+        transform: translate(1800px, 0px);
+    }
+}
+
+.div-two{
+    /* background-color: black; */
+    max-height:max-content;
+    /* position:relative; */
+    margin:0px;
+    padding: 0px;
+    border-top: 10px rgb(76, 236, 89);
+    border-top-style:outset;
+}
+.lorry{
+    width: 170px;
+    position: absolute;
+    top: 430px;
+    right: 0px;
+
+}
+
+.lorry{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name:lorry;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes lorry {
+    from{
+        transform: translate(600px);
+    }
+    to{
+        transform: translate(-1900px);
+    }
+    
+}
+.motorcycle{
+    position:absolute;
+    width: 170px;
+    right: 0px;
+    top:280px ;
+}
+
+.motorcycle{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name:motorcycle;
+    animation-duration:6s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes motorcycle {
+    from{
+        transform: translate(200px);
+    }
+    to{
+        transform: translate(-1900px);
+    }
+    
+}
+.taxi1{
+    position: absolute;
+    width:170px;
+    right: 0px;
+    top: 360px;
+}
+
+.taxi1{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: taxi1;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes taxi1 {
+    from{
+        transform: translate(300px);
+    }
+    to{
+        transform: translate(-1900px);
+    }
+    
+}
+.div-three{
+    max-height:max-content;
+    /* background-color: black; */
+    /* padding-top: 30px; */
+    margin-top:50px;
+    margin-bottom: 0px; 
+    
+}
+.light{
+    width: 130px;
+    bottom: 260px;
+    position: absolute;
+}
+#light1{
+    left:200px;
+}
+#light2{
+    
+    left:550px;
+}
+
+#light3{
+    left:900px;
+}
+#light4{
+    right:140px
+}
+#light5{
+    right:550px;
+}
+.road1{
+    /* position:relative; */
+    margin-bottom: 0px;
+
+}
+#oneway1{
+    position: absolute;
+    bottom:210px;
+    width:300px;
+    left:280px;
+}
+#oneway2{
+    position: absolute;
+    width:300px;
+    bottom: 210px;
+    right: 260px;
+}
+.sportcar{
+    position:absolute;
+    width: 160px;
+    left: 0px;
+    bottom:180px;
+}
+
+.sportcar{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name:sportcar;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes sportcar {
+    from{
+        transform: translate(-600px);
+    }
+    to{
+        transform: translate(1800px);
+    }
+    
+}
+
+section{
+    background-color:#313030;
+}
+.taxi2{
+    position: absolute;
+    width: 170px;
+    left: 0px;
+    bottom: 50px;
+}
+
+.taxi2{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name:taxi2;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes taxi2 {
+    from{
+        transform: translate(-400px);
+    }
+    to{
+        transform: translate(1900px);
+    }
+    
+}
+.lorry1{
+    position: absolute;
+    width: 170px;
+    left: 0px;
+    bottom: 90px;
+}
+
+.lorry1{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: lorry1;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes lorry1 {
+    from{
+        transform: translate(-200px);
+    }
+    to{
+        transform: translate(1900px);
+    }
+    
+}
+.bicycle{
+    position: absolute;
+    width: 150px;
+    left: 0px;
+    bottom:10px;
+}
+.bicycle{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: bicycle;
+    animation-duration: 7s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+}
+@keyframes bicycle {
+    from{
+        transform: translate(-200px);
+    }
+    to{
+        transform: translate(1900px);
+    }
+    
+}
